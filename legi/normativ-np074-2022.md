@@ -498,15 +498,29 @@ A1.1. Condițiile de teren
 
 Tabelul A.1: Condiții de terenuri bune
 
-```text
-Nr. crt. │ Tipul de teren 1 │ Blocuri, bolovănișuri și pietrișuri, conținând mai puțin de 40% nisip și mai puțin de 30% argilă, în condițiile unei stratificații practic uniforme și orizontale (având înclinarea mai mică de 10%) 2 │ Pământuri nisipoase, inclusiv nisipuri prăfoase, îndesate, în condițiile unei stratificații practic uniforme și orizontale 3 │ Pământuri fine cu I(p)<10%: nisipuri argiloase, prafuri nisipoase și prafuri, având e<0.7 și I(c)≥0.75, în condițiile unei stratificații practic uniforme și orizontale 4 │ Pământuri fine cu 10%<i(p)<20%: nisipuri="" argiloase,="" prafuri="" nisipoase-argiloase,="" având="" e<1.0="" și="" i(c)≥0.75,="" în="" condițiile="" unei="" stratificații="" practic="" uniforme="" orizontale │ Pământuri fine cu I(p)>20%: argile nisipoase, argile prăfoase și argile, având e<1.1 și I(c)≥0.75, în condițiile unei stratificații practic uniforme și orizontale 6 │ Roci stâncoase și semistâncoase în condițiile unei stratificații practic uniforme și orizontale 7 │ Umpluturi compactate realizate conform unor documentații de execuție (caiete de sarcini) controlate calitativ de unități autorizate 8 │ Orice combinație între stratificațiile precizate la Nr. crt. 1+6 NOTA: Se exceptează de la încadrarea la pct. 4 și 5 pământurile sensibile la umezire, identificate conform normativului NP 125, iar la pct. 5 pământurile argiloase cu umflări și contracții mari, identificate conform normativului NP 126.
-```
+| Nr. crt. | Tipul de teren |
+|---|---|
+| 1 | Blocuri, bolovănișuri și pietrișuri, conținând mai puțin de 40% nisip și mai puțin de 30% argilă, în condițiile unei stratificații practic uniforme și orizontale (având înclinarea mai mică de 10%) |
+| 2 | Pământuri nisipoase, inclusiv nisipuri prăfoase, îndesate, în condițiile unei stratificații practic uniforme și orizontale |
+| 3 | Pământuri fine cu I<sub>P</sub>\<10%: nisipuri argiloase, prafuri nisipoase și prafuri, având e\<0.7 și I<sub>C</sub>≥0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 4 | Pământuri fine cu 10%\<I<sub>P</sub>\<20%: nisipuri argiloase, prafuri nisipoase-argiloase, având e\<1.0 și I<sub>C</sub>≥0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 5 | Pământuri fine cu I<sub>P</sub>>20%: argile nisipoase, argile prăfoase și argile, având e\<1.1 și I<sub>C</sub>≥0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 6 | Roci stâncoase și semistâncoase în condițiile unei stratificații practic uniforme și orizontale |
+| 7 | Umpluturi compactate realizate conform unor documentații de execuție (caiete de sarcini) controlate calitativ de unități autorizate |
+| 8 | Orice combinație între stratificațiile precizate la Nr. crt. 1÷6 |
+
+NOTĂ: Se exceptează de la încadrarea la pct. 4 și 5 pământurile sensibile la umezire, identificate conform normativului NP 125, iar la pct. 5 pământurile argiloase cu umflări și contracții mari, identificate conform normativului NP 126.
 
 Tabelul A.2: Condiții de terenuri medii
 
-```text
-Nr. crt. │ Tipul de teren 1 │ Pământuri nisipoase, inclusiv nisipuri prăfoase, de îndesare medie, în condițiile unei stratificații practic uniforme și orizontale (având înclinarea mai mică de 10%) 2 │ Pământuri fine cu I(p)<10%: nisipuri argiloase, prafuri nisipoase și prafuri, având e<0.7 și 0.5<ic<0.75, în="" condițiile="" unei="" stratificații="" practic="" uniforme="" și="" orizontale │ Pământuri fine cu 10%<i(p)<20%: nisipuri="" argiloase,="" prafuri="" nisipoase-argiloase,="" având="" e<1.0="" și="" 0.5<i(c)<0.75,="" în="" condițiile="" unei="" stratificații="" practic="" uniforme="" orizontale │ Pământuri fine cu I(p) >20%: argile nisipoase, argile prăfoase și argile, având e<1.1 și 0.5<i(c)<0.75, în="" condițiile="" unei="" stratificații="" practic="" uniforme="" și="" orizontale │ Pământuri argiloase puțin active sau cu activitate medie, definite conform normativului NP 126 6 │ Umpluturi de proveniență cunoscută realizate organizat și conținând materii organice sub 5 % sau umpluturi necompactate inițial, cu o vechime mai mare de 10-12 ani.
-```
+| Nr. crt. | Tipul de teren |
+|---|---|
+| 1 | Pământuri nisipoase, inclusiv nisipuri prăfoase, de îndesare medie, în condițiile unei stratificații practic uniforme și orizontale (având înclinarea mai mică de 10%) |
+| 2 | Pământuri fine cu I<sub>P</sub>\<10%: nisipuri argiloase, prafuri nisipoase și prafuri, având e\<0.7 și 0.5\<I<sub>C</sub>\<0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 3 | Pământuri fine cu 10%\<I<sub>P</sub>\<20%: nisipuri argiloase, prafuri nisipoase-argiloase, având e\<1.0 și 0.5\<I<sub>C</sub>\<0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 4 | Pământuri fine cu I<sub>P</sub>>20%: argile nisipoase, argile prăfoase și argile, având e\<1.1 și 0.5\<I<sub>C</sub>\<0.75, în condițiile unei stratificații practic uniforme și orizontale |
+| 5 | Pământuri argiloase puțin active sau cu activitate medie, definite conform normativului NP 126 |
+| 6 | Umpluturi de proveniență cunoscută realizate organizat și conținând materii organice sub 5 % sau umpluturi necompactate inițial, cu o vechime mai mare de 10-12 ani. |
 
 Tabelul A.3: Condiții de terenuri dificile
 
@@ -1208,9 +1222,19 @@ I3.3. Valorile adâncimii de investigare Z(a) sunt date în Tabelul I.2. Nivelul
 
 Tabelul I.2: Cerințe cu caracter minimal privind adâncimile lucrărilor de foraj geotehnic
 
-```text
-Tipul Lucrării │ Adâncimea minimă de investigare Z(a) (m) Clădiri si lucrări de constructii inginerești, în condițiile fundării directe de suprafață │ Cea mai mare valoare dintre: - Za≥6m - Za≥3.0xB(f), unde B(f) este latura minimă a fundației - În cazul radierelor generale si a fundațiilor a căror efecte se suprapun: Z(a)≥B(b), unde B(b) este latura mică a radierului Umpluturi │ - 0.8h<za<1.2h, unde="" h="" este="" înălțimea="" umpluturii Excavații nesprijinite │ - Za≥2.0m - Za≥0.4h, unde h este adâncimea excavației Structuri liniare - drumuri, căi ferate și piste de aeroport │ - Drumuri și căi ferate: Za≥4m sub nivelul formației propuse - Piste aeroportuare: Za≥6m sub nivelul formației propuse - Se vor respecta și prevederile de la umpluturi și excavații Structuri liniare - tranșee conducte │ - Za≥2m sub nivelul tălpii excavației - Za≥1.5b(Ah) unde b(Ah) este lățimea excavației Platforme de parcare │ - Za>2m sub nivelul formației propuse - Se vor respecta și prevederile de la umpluturi și excavații Excavații sprijinite │ - 0.8h<za<1.2h, unde="" h="" este="" adâncimea="" de="" excavare Pereți de etanșare │ - Za≥2.0m sub nivelul stratului impermeabil Elemente fișate (piloți, minipiloți, coloane etc.) solicitate preponderent axial │ - Za≥5m - Za≥3B unde B este diametrul bazei elementului fișat - Za≥b(g), unde b(g) este latura mică a dreptunghiului care circumscrie grupul de elemente fișate care formează fundația, la nivelul bazei elementului fișat Tuneluri și excavații subterane │ - b(Ab)<za<2b(ab) ,="" unde="" b(ab)="" este="" lățimea="" excavației │ - Depășind suprafața de cedare cu minim 5 m, în terenul stabil sau până la o adâncime sub care cedarea devine improbabilă - Forajele înclinometrice se extind pe o adâncime care depășește baza alunecării.
-```
+| Tipul lucrării | Adâncimea minimă de investigare Z<sub>a</sub> (m) |
+|---|---|
+| Clădiri și lucrări de construcții inginerești, în condițiile fundării directe de suprafață | Cea mai mare valoare dintre: Za≥6m; Za≥3.0xB<sub>f</sub>, unde B<sub>f</sub> este latura minimă a fundației; In cazul radierelor generale si a fundațiilor a căror efecte se suprapun: Za≥B<sub>b</sub>, unde B<sub>b</sub> este latura mică a radierului |
+| Umpluturi | 0.8h\<Za\<1.2h, unde h este înălțimea umpluturii; Za≥6m |
+| Excavații nesprijinite | Za≥2.0m; Za≥0.4h, unde h este adâncimea excavației |
+| Structuri liniare - drumuri, căi ferate și piste de aeroport | Drumuri și căi ferate: Za≥4m sub nivelul formației propuse; Piste aeroportuare: Za≥6m sub nivelul formației propuse; Se vor respecta și prevederile de la umpluturi și excavații |
+| Structuri liniare - tranșee conducte | Za≥2m sub nivelul tălpii excavației; Za≥1.5b<sub>Ah</sub> unde b<sub>Ah</sub> este lățimea excavației |
+| Platforme de parcare | Za>2m sub nivelul formației propuse; Se vor respecta și prevederile de la umpluturi și excavații |
+| Excavații sprijinite | 0.8h\<Za\<1.2h, unde h este adâncimea de excavare; Za≥(t+2.0)m, unde t este fișa susținerii |
+| Pereți de etanșare | Za≥2.0m sub nivelul stratului impermeabil |
+| Elemente fișate (piloți, minipiloți, coloane etc.) solicitate preponderent axial | Za≥5m; Za≥3B unde B este diametrul bazei elementului fișat; Za≥b<sub>g</sub>, unde b<sub>g</sub> este latura mică a dreptunghiului care circumscrie grupul de elemente fișate care formează fundația, la nivelul bazei elementului fișat |
+| Tuneluri și excavații subterane | b<sub>Ab</sub>\<Za\<2b<sub>Ab</sub>, unde b<sub>Ab</sub> este lățimea excavației |
+| Alunecări de teren | Depășind suprafața de cedare cu minim 5 m, în terenul stabil sau până la o adâncime sub care cedarea devine improbabilă; Forajele înclinometrice se extind pe o adâncime care depășește baza alunecării. |
 
 I3.4. Semnificația termenilor utilizați în tabel, este exemplificată în Figura I.1...Figura I.8.
 
