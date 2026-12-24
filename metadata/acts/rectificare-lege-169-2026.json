@@ -1,0 +1,46 @@
+{
+  "title": "Rectificarea nr. 169 din 5 august 2026 referitoare la Legea nr. 169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor",
+  "short_title": "Rectificarea Legii 169/2026",
+  "canonical_citation": "Rectificarea nr. 169/2026",
+  "type": "lege",
+  "number": "169",
+  "year": "2026",
+  "issuer": "Parlamentul României",
+  "issuing_body_kind": "parlament",
+  "domain": "autorizatii",
+  "topics": [
+    "codul-urbanismului",
+    "rectificare",
+    "urbanism"
+  ],
+  "status": "active",
+  "issue_date": "2026-08-05",
+  "publication_date": "2026-10-14",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315198",
+  "official_source": "Portal Legislativ — legislatie.just.ro; Monitorul Oficial nr. 862 din 14.10.2026",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315198",
+  "version_kind": "original",
+  "version": "Forma publicată în M.Of. nr. 862 din 14.10.2026",
+  "import_method": "full-text",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Rectificarea este separată de textul Legii nr. 169/2026, care rămâne în forma publicată.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Rectificarea corectează textul Legii nr. 169/2026 publicat în Monitorul Oficial nr. 661 din 10.08.2026.",
+      "source_article": "Partea introductivă",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315198"
+    }
+  ],
+  "tags": [
+    "rectificare",
+    "urbanism",
+    "autorizare-constructii",
+    "codul-urbanismului",
+    "text-oficial"
+  ],
+  "last_checked": "2026-12-24"
+}
