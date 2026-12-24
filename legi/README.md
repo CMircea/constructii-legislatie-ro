@@ -626,7 +626,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Status: unknown · M.Of. nr. 661/09.09.2014 și 661 bis · effective_date 09.10.2014, derivată din Art. 2 și regula de 30 de zile · 3 articles · 1 annex
   - Art. 3 abrogă Ordinul MTCT nr. 363/2005 pentru NP 114-04; act extern, fără nod repo-local · textul tehnic al anexei nu este importat
   - Import log: [import-log/2026-08-13-normativ-np114-2014.md](../import-log/2026-08-13-normativ-np114-2014.md)
-  - Import log: [import-log/2026-08-05-normativ-np074-2022.md](../import-log/2026-08-05-normativ-np074-2022.md)
+  - Import log: [import-log/2026-12-24-normativ-np074-2022.md](../import-log/2026-12-24-normativ-np074-2022.md)
 - [Normativ NP 123-2022](./normativ-np123-2022.md)
   - Domain: calitate (geotehnic) · Related: Legea 10/1995
   - Official source checked: [Portal Legislativ — Ordinul nr. 2.405/14.09.2022](https://legislatie.just.ro/Public/DetaliiDocument/259494); MDLPA ([reglementare3](https://www.mdlpa.ro/pages/reglementare3))
