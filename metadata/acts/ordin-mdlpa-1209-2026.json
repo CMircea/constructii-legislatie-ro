@@ -1,0 +1,65 @@
+{
+  "title": "Ordinul nr. 1.209 din 7 octombrie 2026 pentru prorogarea unor termene și aprobarea unei derogări de la prevederile Ordinului ministrului dezvoltării, lucrărilor publice și administrației nr. 348/2026 pentru aprobarea Regulamentului privind atestarea tehnico-profesională a auditorilor energetici pentru clădiri",
+  "short_title": "Ordin MDLPA 1209/2026",
+  "canonical_citation": "Ordinul MDLPA nr. 1.209/2026",
+  "type": "ordin",
+  "number": "1209",
+  "year": "2026",
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "nzeb",
+  "topics": [
+    "auditori-energetici",
+    "performanta-energetica",
+    "cladiri"
+  ],
+  "status": "active",
+  "issue_date": "2026-10-07",
+  "publication_date": "2026-10-09",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315111",
+  "official_source": "Portal Legislativ — legislatie.just.ro; Monitorul Oficial nr. 850 din 09.10.2026",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315111",
+  "version_kind": "original",
+  "version": "Forma publicată în M.Of. nr. 850 din 09.10.2026",
+  "article_count": 4,
+  "import_method": "full-text",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară.",
+  "relationships": [
+    {
+      "type": "amends",
+      "target": "ordin-mdlpa-348-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 1 prorogă termenul prevăzut la art. 2 alin. (1) din Ordinul nr. 348/2026.",
+      "source_article": "Art. 1",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315111"
+    },
+    {
+      "type": "references",
+      "target": "lege-372-2005",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 30 alin. (2) din Legea nr. 372/2005.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315111"
+    },
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 382 alin. (1) din Legea nr. 169/2026.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/315111"
+    }
+  ],
+  "tags": [
+    "mdlpa",
+    "auditori-energetici",
+    "performanta-energetica",
+    "cladiri",
+    "atestare-tehnico-profesionala"
+  ],
+  "last_checked": "2026-12-24"
+}
