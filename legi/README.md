@@ -558,7 +558,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: calitate (construcții pentru grădinițe) · Implements: Legea 10/1995
   - Official source checked: [Portal Legislativ — Ordinul nr. 2.487/20.09.2022](https://legislatie.just.ro/Public/DetaliiDocument/259725)
   - Status: unknown · metadata-only · publicat în M.Of. nr. 950/29.09.2022 · intrat în vigoare 29.10.2022, derivat din regula de 30 de zile · încetează aplicabilitatea NP 011-1997
-  - Import log: [import-log/2026-08-10-normativ-np011-2022.md](../import-log/2026-08-10-normativ-np011-2022.md)
+  - Import log: [import-log/2026-12-24-normativ-np011-2022.md](../import-log/2026-12-24-normativ-np011-2022.md)
 - [Ordin MDLPA 2487/2022](./ordin-mdlpa-2487-2022.md)
   - Domain: calitate · Implements: Legea 10/1995, HG 203/2003 · Approves: NP 011-2022 · metadata-only
   - Official source checked: [Portal Legislativ, document 259725](https://legislatie.just.ro/Public/DetaliiDocument/259725)
