@@ -533,7 +533,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: calitate (construcții din lemn) · Related: Legea 10/1995
   - Official source checked: MDLPA ([reglementare7](https://www.mdlpa.ro/pages/reglementare7), poziția VII-6) — O.M.D.L.P.A. nr. 227/13.02.2023
   - Status: active · metadata-only · publicat în M.Of. nr. 136 și 136bis/17.02.2023 · intrat în vigoare 19.03.2023 · abrogă NP 005-2003
-  - Import log: [import-log/2026-06-29-normativ-np005-2022.md](../import-log/2026-06-29-normativ-np005-2022.md)
+  - Import log: [import-log/2026-12-24-normativ-np005-2022.md](../import-log/2026-12-24-normativ-np005-2022.md)
 - [Ordin MDLPA 227/2023](./ordin-mdlpa-227-2023.md)
   - Domain: calitate (construcții din lemn) · Implements: Legea 10/1995
   - Official source checked: Portal Legislativ ([forma oficială](https://legislatie.just.ro/Public/DetaliiDocument/265158))
