@@ -265,7 +265,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: calitate · Related: Legea 10/1995, Legea 50/1991
   - Official source checked: MDLPA ([reglementare21](https://www.mdlpa.ro/pages/reglementare21)) — O.M.D.L.P.A. nr. 770/30.05.2025
   - Status: active · metadata-only · intrat în vigoare 18.05.2025 · înlocuiește P 130 din 1999/2003
-  - Import log: [import-log/2026-06-28-normativ-p130-2025.md](../import-log/2026-06-28-normativ-p130-2025.md)
+  - Import log: [import-log/2026-12-24-normativ-p130-2025.md](../import-log/2026-12-24-normativ-p130-2025.md)
 - [Ordin MDLPA 770/2025](./ordin-mdlpa-770-2025.md)
   - Domain: calitate · Implements: Legea 10/1995
   - Official source checked: Portal Legislativ ([forma oficială](https://legislatie.just.ro/Public/DetaliiDocument/299154))
