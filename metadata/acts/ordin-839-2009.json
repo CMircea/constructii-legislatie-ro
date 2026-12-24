@@ -9,7 +9,7 @@
   "issuing_body_kind": "minister",
   "domain": "autorizatii",
   "topics": ["autorizatii", "norme-metodologice", "autorizare-constructii"],
-  "status": "active",
+  "status": "repealed",
   "issue_date": "2009-10-12",
   "publication_medium": "portal-legislativ",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/156617",
@@ -22,7 +22,7 @@
   "article_count": 85,
   "annex_count": 0,
   "import_method": "Portal Legislativ forma printabila (ORDIN + NORMA separate) → text extract via curl → Markdown combinat",
-  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară.",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 576 alin. (3) lit. e), în vigoare de la 25.08.2026. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "implements": ["lege-50-1991"],
   "related_acts": [
     "lege-10-1995",

@@ -9,7 +9,7 @@
   "issuing_body_kind": "parlament",
   "domain": "autorizatii",
   "topics": ["constructii", "autorizare-constructii", "urbanism", "locuinte"],
-  "status": "active",
+  "status": "repealed",
   "issue_date": "1991-07-29",
   "publication_medium": "portal-legislativ",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/1515",
@@ -22,7 +22,7 @@
   "article_count": 64,
   "annex_count": 3,
   "import_method": "printable HTML → Markdown",
-  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară.",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 576 alin. (3) lit. b), în vigoare de la 25.08.2026. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "related_acts": ["hg-343-2017", "lege-10-1995", "lege-292-2018", "lege-350-2001"],
   "amended_by": ["og-7-2026", "lege-7-2020", "oug-26-2022"],
   "tags": [

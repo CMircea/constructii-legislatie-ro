@@ -16,7 +16,7 @@
     "experti-tehnici",
     "regulament"
   ],
-  "status": "unknown",
+  "status": "active",
   "issue_date": "1995-11-20",
   "publication_date": "1995-12-11",
   "publication_medium": "monitorul-oficial",
@@ -30,7 +30,7 @@
   "article_count": 5,
   "annex_count": 1,
   "import_method": "metadata-only",
-  "rights_note": "Portal Legislativ confirmă identitatea, emitentul, data emiterii și publicarea în M.Of. nr. 286/11.12.1995. Art. 4 prevede intrarea în vigoare în termen de 30 de zile de la publicare, dar effective_date este omisă deoarece taskul cere o dată numai dacă este explicită. Forma consolidată indică explicit că titlul hotărârii și art. 1 au fost modificate, iar anexa (Regulamentul) a fost înlocuită prin HG 742/2018, publicată în M.Of. nr. 828/27.09.2018. Statusul juridic curent nu este declarat explicit și rămâne unknown. Textul legal și Regulamentul anexat nu sunt importate.",
+  "rights_note": "Portal Legislativ confirmă identitatea, emitentul, data emiterii și publicarea în M.Of. nr. 286/11.12.1995. Art. 4 prevede intrarea în vigoare în termen de 30 de zile de la publicare, dar effective_date este omisă deoarece taskul cere o dată numai dacă este explicită. Forma consolidată indică explicit că titlul hotărârii și art. 1 au fost modificate, iar anexa (Regulamentul) a fost înlocuită prin HG 742/2018, publicată în M.Of. nr. 828/27.09.2018. Statusul juridic curent nu este declarat explicit și rămâne unknown. Textul legal și Regulamentul anexat nu sunt importate. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 577 alin. (5), prevede expres că regulamentul anexat rămâne în vigoare până la modificarea lui. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "amended_by": ["hg-742-2018", "hg-5-2024"],
   "relationships": [
     {

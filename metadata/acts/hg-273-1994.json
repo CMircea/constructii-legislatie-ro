@@ -13,7 +13,7 @@
     "receptie-constructii",
     "regulament-receptie"
   ],
-  "status": "unknown",
+  "status": "active",
   "issue_date": "1994-06-14",
   "publication_date": "1994-07-28",
   "publication_medium": "monitorul-oficial",
@@ -27,7 +27,7 @@
   "article_count": 53,
   "annex_count": 7,
   "import_method": "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat",
-  "rights_note": "Portal Legislativ confirmă identitatea hotărârii și regulamentului, forma consolidată la 28 iulie 2006 și publicarea în Monitorul Oficial. Textul oficial combină ordinul de aprobare din documentul 74081 cu regulamentul și cele 6 anexe din documentul 74082; nu se adaugă relații noi și nu se inferă status curent.",
+  "rights_note": "Portal Legislativ confirmă identitatea hotărârii și regulamentului, forma consolidată la 28 iulie 2006 și publicarea în Monitorul Oficial. Textul oficial combină ordinul de aprobare din documentul 74081 cu regulamentul și cele 6 anexe din documentul 74082; nu se adaugă relații noi și nu se inferă status curent. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 577 alin. (6), prevede expres că regulamentul anexat rămâne în vigoare până la modificarea lui. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "amended_by": [
     "hg-343-2017"
   ],

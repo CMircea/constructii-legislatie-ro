@@ -6,7 +6,7 @@ number: "233"
 year: "2016"
 canonical_citation: "Ordin nr. 233/2016"
 domain: urbanism
-status: active
+status: partially_repealed
 issue_date: "2016-02-26"
 publication_date: "2016-03-17"
 effective_date: "2016-03-17"
@@ -26,6 +26,8 @@ import_method: metadata-only
 ---
 
 # Ordin MDRAP 233/2016 — norme metodologice pentru Legea 350/2001
+
+> **Abrogat parțial la 25.08.2026** prin Legea nr. 169/2026, art. 576 alin. (3) lit. d) ([text](lege-169-2026.md#art-576)). Rămân în vigoare anexele nr. 4, 5 și 6 la normele metodologice.
 
 **Titlu oficial:** Ordinul nr. 233/2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 350/2001 privind amenajarea teritoriului și urbanismul și de elaborare și actualizare a documentațiilor de urbanism
 

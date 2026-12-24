@@ -16,7 +16,7 @@
     "pud",
     "puz"
   ],
-  "status": "active",
+  "status": "repealed",
   "issue_date": "2001-07-06",
   "publication_medium": "portal-legislativ",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307036",
@@ -29,7 +29,7 @@
   "article_count": 68,
   "annex_count": 2,
   "import_method": "Portal Legislativ forma printabilă consolidată 2026 → text extract via Python HTML parser → Markdown",
-  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Reconcilierea din 2026-07-17 actualizează forma consolidată de la 27.12.2016 la 25.02.2026, Portal ID 307036.",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Reconcilierea din 2026-07-17 actualizează forma consolidată de la 27.12.2016 la 25.02.2026, Portal ID 307036. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 576 alin. (3) lit. a), în vigoare de la 25.08.2026. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "related_acts": [
     "lege-50-1991"
   ],

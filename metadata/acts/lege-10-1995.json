@@ -9,7 +9,7 @@
   "issuing_body_kind": "parlament",
   "domain": "calitate",
   "topics": ["constructii", "calitate-constructii", "sisteme-calitate"],
-  "status": "active",
+  "status": "partially_repealed",
   "issue_date": "1995-01-18",
   "publication_medium": "portal-legislativ",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/182108",
@@ -22,7 +22,7 @@
   "article_count": 44,
   "annex_count": 0,
   "import_method": "Portal Legislativ forma printabila → text extract via curl → Markdown",
-  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară.",
+  "rights_note": "Text oficial public reprodus din Portal Legislativ pentru referință. Sursa oficială rămâne autoritară. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 576 alin. (3) lit. c), în vigoare de la 25.08.2026. Sunt abrogate art. 1-9, art. 11-40 și art. 42-44. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "related_acts": ["hg-525-2013", "lege-50-1991", "oug-148-2024", "ordin-mdlpa-710-2026"],
   "amended_by": ["oug-17-2026", "og-31-2023", "lege-7-2020", "lege-163-2016", "lege-207-2025", "oug-52-2025", "lege-177-2015", "lege-204-2020", "oug-87-2025", "oug-46-2015", "oug-26-2022"],
   "tags": [

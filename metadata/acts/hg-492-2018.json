@@ -9,7 +9,7 @@
   "issuing_body_kind": "guvern",
   "domain": "calitate",
   "topics": ["calitate-constructii", "control-de-stat", "regulament-control"],
-  "status": "unknown",
+  "status": "active",
   "issue_date": "2018-07-05",
   "publication_date": "2018-07-12",
   "publication_medium": "monitorul-oficial",
@@ -23,7 +23,7 @@
   "annex_count": 1,
   "effective_date": "2018-09-10",
   "import_method": "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat",
-  "rights_note": "Portal Legislativ confirmă identitatea hotărârii și a regulamentului anexat, publicarea în Monitorul Oficial al României, Partea I, nr. 594 din 12 iulie 2018 și forma originală. Textul integral combină documentele Portal 202598 și 202599 în actul existent; cele 18 articole juridice sunt ancorate art-*, iar cele 23 de prevederi tehnice S_PCT sunt ancorate pct-*. Anexa este ancorată anexa-1. Art. 3 prevede intrarea în vigoare la 60 de zile de la publicare; effective_date 2018-09-10 și relația existentă implements -> lege-10-1995 sunt păstrate. Art. 4 abrogă HG nr. 272/1994, documentată în text fără relație nouă. Nu s-au folosit OCR, PDF, DOCX sau binare sursă; statusul curent rămâne unknown.",
+  "rights_note": "Portal Legislativ confirmă identitatea hotărârii și a regulamentului anexat, publicarea în Monitorul Oficial al României, Partea I, nr. 594 din 12 iulie 2018 și forma originală. Textul integral combină documentele Portal 202598 și 202599 în actul existent; cele 18 articole juridice sunt ancorate art-*, iar cele 23 de prevederi tehnice S_PCT sunt ancorate pct-*. Anexa este ancorată anexa-1. Art. 3 prevede intrarea în vigoare la 60 de zile de la publicare; effective_date 2018-09-10 și relația existentă implements -> lege-10-1995 sunt păstrate. Art. 4 abrogă HG nr. 272/1994, documentată în text fără relație nouă. Nu s-au folosit OCR, PDF, DOCX sau binare sursă; statusul curent rămâne unknown. Status actualizat la 2026-12-24: Legea nr. 169/2026, art. 577 alin. (7), prevede expres că regulamentul anexat rămâne în vigoare până la modificarea lui. Sursa: https://legislatie.just.ro/Public/DetaliiDocumentAfis/313329",
   "implements": ["lege-10-1995"],
   "relationships": [
     {

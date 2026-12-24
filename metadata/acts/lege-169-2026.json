@@ -15,7 +15,7 @@
     "autorizare",
     "calitate"
   ],
-  "status": "unknown",
+  "status": "active",
   "issue_date": "2026-08-05",
   "publication_date": "2026-08-10",
   "effective_date": "2026-08-25",
@@ -28,7 +28,7 @@
   "article_count": 584,
   "annex_count": 8,
   "import_method": "Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors",
-  "rights_note": "Textul este reprodus pentru referință juridică din forma publicată în Monitorul Oficial. Art. 575 stabilește intrarea în vigoare la 15 zile de la publicare; data de 2026-08-25 este derivată mecanic. Art. 576 alin. (3) enumeră acte abrogate, însă schema repository nu are relația repeals; aceste efecte sunt documentate în import-log, fără muchii reinterpretate.",
+  "rights_note": "Textul este reprodus pentru referință juridică din forma publicată în Monitorul Oficial. Art. 575 stabilește intrarea în vigoare la 15 zile de la publicare; data de 2026-08-25 este derivată mecanic. Art. 576 alin. (3) enumeră acte abrogate, însă schema repository nu are relația repeals; aceste efecte sunt documentate în import-log, fără muchii reinterpretate. Status actualizat la 2026-12-24: în vigoare de la 25.08.2026 (art. 575). Rectificată prin Rectificarea nr. 169/2026, M. Of. nr. 862 din 14.10.2026, care nu este aplicată în text.",
   "related_acts": [
     "lege-350-2001",
     "lege-50-1991",
