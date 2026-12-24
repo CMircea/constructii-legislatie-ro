@@ -1,0 +1,59 @@
+{
+  "title": "Cod de proiectare seismică – Partea I – Prevederi de proiectare pentru clădiri, indicativ P 100-1/2025",
+  "short_title": "Normativ P 100-1/2025",
+  "canonical_citation": "P 100-1/2025",
+  "type": "normativ",
+  "number": "1539",
+  "year": "2026",
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "calitate",
+  "topics": [
+    "seismic",
+    "proiectare-seismica",
+    "cod-proiectare",
+    "cladiri",
+    "p100"
+  ],
+  "status": "active",
+  "issue_date": "2026-12-04",
+  "publication_date": "2026-12-21",
+  "effective_date": "2026-12-21",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--1042bis--2026.html",
+  "official_source": "Monitorul Oficial al României, Partea I, nr. 1042 și nr. 1042 bis din 21.12.2026",
+  "official_detail_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--1042bis--2026.html",
+  "version_kind": "original",
+  "version": "Forma publicată în Monitorul Oficial nr. 1042 bis din 21.12.2026; textul nu este importat",
+  "import_method": "metadata-only",
+  "rights_note": "Aprobat prin Ordinul MDLPA nr. 1.539/2026. Ordinul intră în vigoare la publicare (art. 2 alin. (1)), dar codul se aplică obligatoriu la 24 de luni de la publicare (art. 2 alin. (2)), adică de la 21.12.2028. Până atunci poate fi aplicat la cererea investitorului, consemnată în tema de proiectare (art. 3), iar P 100-1/2013 rămâne în vigoare (art. 5 alin. (1)). Metadata-only: textul nu este importat în acest repository.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "normativ-p100-1-2013",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 5 alin. (1) din Ordinul nr. 1.539/2026 abrogă Ordinul nr. 2.465/2013, care aprobă P 100-1/2013, la împlinirea termenului de 24 de luni.",
+      "source_article": "Ordinul nr. 1.539/2026, art. 5 alin. (1)",
+      "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--1042bis--2026.html"
+    },
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul ordinului citează art. 377 alin. (3) din Legea nr. 169/2026.",
+      "source_article": "Preambul",
+      "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--1042bis--2026.html"
+    }
+  ],
+  "tags": [
+    "seismic",
+    "proiectare-seismica",
+    "cladiri",
+    "cod-de-proiectare",
+    "p100",
+    "mdlpa"
+  ],
+  "last_checked": "2026-12-24"
+}
