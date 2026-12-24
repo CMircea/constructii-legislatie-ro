@@ -543,7 +543,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: calitate (structuri beton armat) · Related: Legea 10/1995, Normativ P 100-1/2013
   - Official source checked: MDLPA ([reglementare4](https://www.mdlpa.ro/pages/reglementare4)) — O.M.D.L.P.A. nr. 880/23.06.2025
   - Status: active · metadata-only · publicat în M.Of. nr. 630 și 630 bis/04.07.2025 · intrat în vigoare 01.01.2026 · înlocuiește NP 007-1997
-  - Import log: [import-log/2026-06-29-normativ-np007-2025.md](../import-log/2026-06-29-normativ-np007-2025.md)
+  - Import log: [import-log/2026-12-24-normativ-np007-2025.md](../import-log/2026-12-24-normativ-np007-2025.md)
 - [Ordin MDLPA 880/2025](./ordin-mdlpa-880-2025.md)
   - Domain: calitate (structuri beton armat) · Implements: Legea 10/1995
   - Official source checked: Portal Legislativ ([forma oficială](https://legislatie.just.ro/Public/DetaliiDocumentAfis/299628))
