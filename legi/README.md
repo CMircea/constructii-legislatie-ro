@@ -681,7 +681,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: calitate (instalații electrice aferente clădirilor) · Related: Legea 10/1995
   - Official source checked: MDLPA ([reglementare12](https://www.mdlpa.ro/pages/reglementare12)) — O.M.D.R.T. nr. 2.741/01.10.2011
   - Status: active · metadata-only · publicat în M.Of. nr. 802 bis/14.11.2011 · completare 2023 (O.M.D.L.P.A. nr. 959/2023, vigoare 11.07.2023) · probabil abrogă I 7-2002 (neconfirmat)
-  - Import log: [import-log/2026-06-29-normativ-i7-2011.md](../import-log/2026-06-29-normativ-i7-2011.md)
+  - Import log: [import-log/2026-12-24-normativ-i7-2011.md](../import-log/2026-12-24-normativ-i7-2011.md)
 - [Normativ CR 2-1-1.1/2022](./normativ-cr2-1-1-1-2022.md)
   - Domain: calitate (pereți structurali beton armat) · Related: Legea 10/1995
   - Official source checked: MDLPA ([reglementare1](https://www.mdlpa.ro/pages/reglementare1), intrarea I-21) — O.M.D.L.P.A. nr. 171/01.02.2023
