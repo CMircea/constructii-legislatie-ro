@@ -160,7 +160,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: energetic · Related: Legea 50/1991, Legea 10/1995
   - Official source checked: Portal Legislativ ([`/Public/DetaliiDocument/265880`](https://legislatie.just.ro/Public/DetaliiDocument/265880))
   - Status: active · full official actualizata text imported 2026-06-28 · 43 articles · 0 annexes · consolidated 25.07.2024
-  - Import log: [import-log/2026-06-28-lege-372-2005.md](../import-log/2026-06-28-lege-372-2005.md)
+  - Import log: [import-log/2026-12-24-lege-372-2005.md](../import-log/2026-12-24-lege-372-2005.md)
 - [Legea 307/2006](./lege-307-2006.md)
   - Domain: incendiu · Related: Legea 50/1991, Legea 10/1995
   - Official source checked: Portal Legislativ ([`/Public/DetaliiDocument/309352`](https://legislatie.just.ro/Public/DetaliiDocument/309352))
