@@ -250,7 +250,7 @@ The complete current inventory is generated from all `metadata/acts/*.json` file
   - Domain: incendiu (instalații de stingere) · Related: NP 086-2005 (abrogat de acest act)
   - Official source checked: MDLPA ([reglementare28](https://www.mdlpa.ro/pages/reglementare28), poziția XXVIII-15) — O.M.D.R.A.P. nr. 2.463/08.08.2013
   - Status: active · metadata-only · publicat în M.Of. nr. 595 bis/24.09.2013 · modificat prin O.M.D.R.A.P. nr. 6026/25.10.2018 · effective date neconfirmată · abrogă NP 086-2005 (relație promovată 2026-07-02, `amends`/`related_acts`)
-  - Import log: [import-log/2026-07-01-normativ-p118-2-2013.md](../import-log/2026-07-01-normativ-p118-2-2013.md)
+  - Import log: [import-log/2026-12-24-normativ-p118-2-2013.md](../import-log/2026-12-24-normativ-p118-2-2013.md)
 - [NP 086-2005](./normativ-np086-2005.md)
   - Domain: incendiu (instalații de stingere) · Related: none · Amended by: Normativ P 118/2-2013
   - Official source checked: Portal Legislativ ([DetaliiDocumentAfis/62176](https://legislatie.just.ro/Public/DetaliiDocumentAfis/62176)) — Ordinul MTCT nr. 217/17.02.2005; abrogare confirmată încrucișat prin Ordinul MDRAP nr. 2.463/2013 ([DetaliiDocumentAfis/151521](https://legislatie.just.ro/Public/DetaliiDocumentAfis/151521), Art. 3) și MDLPA reglementare28
